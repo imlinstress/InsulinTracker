@@ -1,0 +1,13 @@
+.gradle/
+local.properties
+.idea/
+*.iml
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local release archives and APK binaries (published as GitHub Release assets instead).
+release/
+*.apk

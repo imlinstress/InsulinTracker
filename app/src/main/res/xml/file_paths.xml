@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Insulin Tracker - Android insulin injection and weight tracker.
+  Copyright (C) 2026 imlinstress
+  Licensed under the GNU General Public License v3 or later (SPDX: GPL-3.0-or-later).
+  See LICENSE for the full license text: <https://www.gnu.org/licenses/>.
+-->
+<paths>
+    <external-files-path name="exports" path="." />
+    <files-path name="internal" path="." />
+</paths>
